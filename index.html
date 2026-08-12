@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saidamirkhon Saidakhmedov — iOS Apps</title>
+<meta name="description" content="iOS apps and games by Saidamirkhon Saidakhmedov.">
+<style>
+  :root {
+    --bg: #fdfdfb;
+    --fg: #1a1a1a;
+    --muted: #666;
+    --card: #ffffff;
+    --border: #e2e0d9;
+    --accent: #1b7a3d;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171c;
+      --fg: #f0f0f0;
+      --muted: #9aa0a8;
+      --card: #1c2027;
+      --border: #2c313a;
+      --accent: #34c759;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 20px 80px; }
+  header { margin-bottom: 48px; }
+  h1 { font-size: 1.9em; margin: 0 0 6px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); margin: 0; }
+  h2 { font-size: 1.1em; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 40px 0 16px; }
+  .card {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  .card:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .icon {
+    width: 68px; height: 68px; flex: 0 0 68px;
+    border-radius: 15px;
+    background: linear-gradient(160deg, #1e7a42, #0d3f22);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 34px; color: #f5d97a;
+  }
+  .card h3 { margin: 0 0 2px; font-size: 1.12em; }
+  .card p { margin: 0; color: var(--muted); font-size: 0.94em; }
+  footer {
+    margin-top: 56px; padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted); font-size: 0.9em;
+  }
+  a { color: var(--accent); }
+  footer a { margin-right: 16px; display: inline-block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Saidamirkhon Saidakhmedov</h1>
+    <p class="sub">iOS apps &amp; games</p>
+  </header>
+
+  <h2>Apps</h2>
+
+  <a class="card" href="https://apps.apple.com/us/app/spider-solitaire-dark-mode/id6794281604">
+    <div class="icon">&#9824;</div>
+    <div>
+      <h3>Spider Solitaire Dark Mode</h3>
+      <p>The classic card game with a beautiful dark mode, illustrated face cards, and three difficulty levels. Free on the App Store.</p>
+    </div>
+  </a>
+
+  <footer>
+    <a href="https://sites.google.com/view/spider-solitaire-dark-mode/privacy-policy">Privacy Policy</a>
+    <a href="https://sites.google.com/view/spider-solitaire-dark-mode/support">Support</a>
+    <a href="mailto:saeedamir8060@gmail.com">Contact</a>
+    <p>&copy; 2026 Saidamirkhon Saidakhmedov</p>
+  </footer>
+
+</div>
+</body>
+</html>
